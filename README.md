@@ -25,7 +25,7 @@ Instead, a **small sample file** is provided under `data/sample_tripdata.parquet
 
 ## ⚙️ Setup Instructions
 
-### 1. Clone the Repository
-```bash
-git clone https://github.com/<your-username>/nyc-taxi-bigdata.git
-cd nyc-taxi-bigdata
+The Scripts are upload in the repository:
+01_data_exploration.ipynb
+02_mapreduce_processing.ipynb
+03_visualizations.ipynb
