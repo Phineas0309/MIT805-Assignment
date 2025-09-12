@@ -26,6 +26,6 @@ Instead, a **small sample file** is provided under `data/sample_tripdata.parquet
 ## ⚙️ Setup Instructions
 
 The Scripts are upload in the repository:
-- 01_data_exploration.ipynb
-- 02_mapreduce_processing.ipynb
--03_visualizations.ipynb
+- ** 01_data_exploration.ipynb **
+- ** 02_mapreduce_processing.ipynb **
+-** 03_visualizations.ipynb **
