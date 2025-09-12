@@ -1,4 +1,4 @@
-# NYC Yellow Taxi Big Data Project 🚕📊
+# NYC Yellow Taxi Big Data Project 🚕
 
 ## 📌 Overview
 This project is part of **MIT 805 – Big Data** coursework.  
@@ -19,7 +19,7 @@ The work is divided into two assignments:
 - **Fields include:** Vendor ID, pickup/dropoff times, passenger count, trip distance, payment type, fares, tips, tolls, surcharges, and location IDs.  
 
 ⚠️ Due to size restrictions, the raw dataset is **not uploaded here**.  
-Instead, a **small sample file** is provided under `data/sample_tripdata.parquet` for testing.  
+Instead, a **small sample file** is shown in the 01_data_exploration (1).ipynb script.
 
 ---
 
