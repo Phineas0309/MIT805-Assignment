@@ -27,3 +27,4 @@ Instead, in the script MIT805_Map_reduce_Assignment_2 the data is loaded from Ka
 
 The Scripts are upload in the repository:
 - ** MIT805_Map_reduce_Assignment_2.ipynb **
+- This script can be downloaded and ran on Google Colab.
