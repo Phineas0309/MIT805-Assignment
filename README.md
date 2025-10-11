@@ -15,17 +15,15 @@ The work is divided into two assignments:
 - **Name:** NYC Yellow Taxi Trip Records  
 - **Source:** [NYC Taxi and Limousine Commission (TLC)](https://www.nyc.gov/html/tlc/html/about/trip_record_data.shtml)  
 - **Format:** Parquet (`.parquet`)  
-- **Size:** ~29.3 GB (compressed, 168 files)  
+- **Size:** ~27.5 GB (compressed, 154 monthly files)  
 - **Fields include:** Vendor ID, pickup/dropoff times, passenger count, trip distance, payment type, fares, tips, tolls, surcharges, and location IDs.  
 
 ⚠️ Due to size restrictions, the raw dataset is **not uploaded here**.  
-Instead, a **small sample file** is shown in the 01_data_exploration (1).ipynb script.
+Instead, in the script MIT805_Map_reduce_Assignment_2 the data is loaded from Kaggle.
 
 ---
 
 ## ⚙️ Setup Instructions
 
 The Scripts are upload in the repository:
-- ** 01_data_exploration.ipynb **
-- ** 02_mapreduce_processing.ipynb **
-- ** 03_visualizations.ipynb **
+- ** MIT805_Map_reduce_Assignment_2.ipynb **
